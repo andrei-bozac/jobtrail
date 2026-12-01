@@ -2,16 +2,6 @@
 
 JobTrail is a web application for keeping track of job and internship applications. It stores the companies you are interested in, the people you have talked to, the applications you have sent and the interviews that followed.
 
-The project was built for the course *Java Technologies and Platforms for Distributed Systems*. Its main technical goal is to work with three different database systems at the same time, each one owning a different part of the data:
-
-| Database   | Tables               |
-|------------|----------------------|
-| PostgreSQL | `companie`, `contact` |
-| SQL Server | `aplicare`           |
-| Oracle     | `interviu`           |
-
-The user interface and the domain names (entities, fields, URLs) are in Romanian.
-
 ## Features
 
 - Full CRUD for companies, contacts, applications and interviews
